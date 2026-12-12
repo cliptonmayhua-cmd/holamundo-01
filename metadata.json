@@ -1,0 +1,6 @@
+{
+  "name": "FlujoAnual",
+  "description": "Plataforma para controlar tus ingresos y egresos durante todo el año con resumen mensual, presupuesto y gráficos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
